@@ -69,6 +69,7 @@ files = [
 
 [package.dependencies]
 idna = ">=2.8"
+typing_extensions = {version = ">=4.5", markers = "python_version < \"3.13\""}
 
 [package.extras]
 trio = ["trio (>=0.32.0)"]
@@ -853,6 +854,7 @@ files = [
 
 [package.dependencies]
 anyio = ">=3.6.2,<5"
+typing-extensions = {version = ">=4.10.0", markers = "python_version < \"3.13\""}
 
 [package.extras]
 full = ["httpx (>=0.27.0,<0.29.0)", "httpx2 (>=2.0.0)", "itsdangerous", "jinja2", "python-multipart (>=0.0.18)", "pyyaml"]
@@ -1236,5 +1238,5 @@ files = [
 
 [metadata]
 lock-version = "2.1"
-python-versions = ">=3.14"
-content-hash = "2c094b5e98a6a03ec5c0c1a1eceb1041d930511173f86381aedfe0823a9dd566"
+python-versions = ">=3.11,<3.13"
+content-hash = "7e9ed64874bbf1c1b830b9be3ce5f98289bd16e93eec5ff325e33b1599d22a51"
