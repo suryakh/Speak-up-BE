@@ -5,7 +5,7 @@ description = "ai for speakup"
 authors = [
     {name = "Your Name",email = "you@example.com"}
 ]
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.14"
 dependencies = [
     "fastapi (>=0.139.2,<0.140.0)",
     "uvicorn[standard] (>=0.51.0,<0.52.0)",
