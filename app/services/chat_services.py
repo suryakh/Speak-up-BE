@@ -13,5 +13,5 @@ class ChatService:
             request.messages
         )
         return ChatResponse(
-            content=reply.content[0].text
+            content=reply
         )
