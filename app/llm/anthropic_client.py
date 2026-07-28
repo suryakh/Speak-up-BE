@@ -29,4 +29,4 @@ class AnthropicClient(BaseLLMClient):
             if block.type == "text":
                 text += block.text
 
-        return response
+        return text
